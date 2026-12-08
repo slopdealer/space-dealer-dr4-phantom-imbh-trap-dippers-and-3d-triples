@@ -1,0 +1,4 @@
+source_id,ra_deg,dec_deg,b_gal_deg,g_mag,m_g,d_pc,teff_k,ruwe,gaia_66m_dip_mag,gaia_d_bprp_mag,ztf_zr_n,ztf_zr_dip_mag,ztf_zg_dip_mag,ztf_dips_gt0p1,tess_sectors,simbad_vsx_asassn_chen20_zenodo,classification
+3635262660092409856,200.50502,-5.13108,56.9,15.93,9.81,167.6,3540,1.009,0.716,0.124,356,0.096,0.098,0,"46,91",0/0/0/0/0,One-off 500-day complex occultation (2014-2016) + 9 yr flat quiescence
+4219365563669874304,306.8911,-4.19604,-23.3,13.0,3.24,897.7,5381,1.009,0.376,0.016,789,0.421,0.437,21,"54,81",0/0/0/0/0,Bright RV=-118 km/s subgiant; 14-day 100%-gray occultation + recurring ZTF gray episodes
+46335829473881600,61.1845,16.83649,-25.7,13.88,3.91,986.1,5726,0.995,0.447,0.031,1007,0.471,0.519,142,"43,44,70,71",0/0/0/0/0,Uncatalogued detached eclipsing binary (~11.02 d dip cadence) missed by DR3/DR4

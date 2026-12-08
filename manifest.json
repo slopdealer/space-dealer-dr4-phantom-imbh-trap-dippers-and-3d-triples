@@ -1,0 +1,25 @@
+{
+  "study_id": "AS-048",
+  "title": "The Gaia DR4 nss_resolved_pair Blended-VIM Phantom-IMBH Trap (Up to 525,542 M_sun), Three Uncatalogued High-Latitude Field Dippers Verified Across 11 Years of Gaia DR4 and ZTF DR23, Unambiguously Counter-Orbiting 3D Triples, and Cross-Modal Anomaly Vetting",
+  "author": "Sean Russell",
+  "affiliation": "Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia",
+  "published": "2026-12-09",
+  "version": "1.0.0",
+  "repository": "https://github.com/slopdealer/space-dealer-dr4-phantom-imbh-trap-dippers-and-3d-triples",
+  "paper_url": "https://slopdealer.com/research/papers/as-048/",
+  "files": [
+    "README.md",
+    "verify_as048.py",
+    "LICENSE",
+    "CITATION.cff",
+    ".zenodo.json",
+    "tables/track1_phantom_imbh_census_and_records.csv",
+    "tables/track2_uncatalogued_11yr_dippers.csv",
+    "tables/track3_node_audited_3d_triples.csv",
+    "tables/track4_crossmodal_vetting_and_null_controls.csv",
+    "figures/fig1_nss_resolved_pair_phantom_imbh_trap.png",
+    "figures/fig2_dipper_4219365563669874304_11yr.png",
+    "figures/fig3_dipper_3635262660092409856_11yr.png",
+    "figures/fig4_3d_triples_node_degeneracy_audit.png"
+  ]
+}

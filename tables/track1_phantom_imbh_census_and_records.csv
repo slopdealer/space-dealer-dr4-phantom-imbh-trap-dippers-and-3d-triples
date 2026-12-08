@@ -1,0 +1,20 @@
+section,solution_type_or_id,count_or_m_inv_msun,ipd_gt0_frac_or_ipd,med_vari_range_or_sep_mas,notes
+clean_census_ge10,DiverseJerk,1174,,,"flags=0, tuwe_primary<2.5, max=525541.8 M_sun"
+clean_census_ge10,DiverseAcceleration,391,,,"flags=0, tuwe_primary<2.5, max=19057.6 M_sun"
+clean_census_ge10,ResolvedPairJerk,2,,,"flags=0, tuwe_primary<2.5, max=18.5 M_sun"
+clean_census_ge100,DiverseJerk,494,0.86,0.43,"424/493 ipd>0 (OR=23.68, p=1.54e-102), 20.5x med range vs low-mass DJ"
+clean_census_ge100,DiverseAcceleration,127,0.84,0.191,"105/125 ipd>0 (OR=20.24, p=5.79e-40), 9.1x med range vs low-mass DJ"
+clean_census_ge1000,DiverseJerk,88,,,"flags=0, tuwe_primary<2.5"
+clean_census_ge1000,DiverseAcceleration,15,,,"flags=0, tuwe_primary<2.5"
+control_lowmass_0p05_1,DiverseJerk,500,0.206,0.021,"103/500 ipd>0, med vari range 0.021 mag"
+control_linear,ResolvedPairLinear,500,0.336,0.052,"168/500 ipd>0, med vari range 0.052 mag"
+top_record_holder,49431263941291776,367076.75,50,428.7,DiverseJerk G=15.716955 vari_rng=0.80824304 tuwe=0.71
+top_record_holder,4263145166080639104,272969.26,11,1468.5,DiverseJerk G=16.709532 vari_rng=None tuwe=0.91
+top_record_holder,5822809075868702592,78020.43,17,2111.6,DiverseJerk G=15.1737175 vari_rng=None tuwe=0.60
+top_record_holder,6761304338229519872,72634.07,36,372.4,DiverseJerk G=15.43764 vari_rng=0.86553293 tuwe=0.77
+top_record_holder,3161976020195398656,52137.9,0,3926.6,DiverseJerk G=16.947578 vari_rng=0.8662043 tuwe=0.80
+top_record_holder,4085820431873190400,40859.18,53,279.7,DiverseJerk G=16.241627 vari_rng=0.86911565 tuwe=0.77
+top_record_holder,526391299178633344,28652.52,52,561.6,DiverseJerk G=13.736672 vari_rng=0.012519866 tuwe=1.03
+top_record_holder,6074388159588519936,19057.55,56,363.7,DiverseAcceleration G=12.867776 vari_rng=None tuwe=0.28
+top_record_holder,5121840313998973312,11455.52,41,3260.7,DiverseJerk G=13.979659 vari_rng=0.82906234 tuwe=0.99
+top_record_holder,4002571321264071040,8664.25,42,295.4,DiverseJerk G=14.9766 vari_rng=0.1710997 tuwe=0.89
