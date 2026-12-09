@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this study, data tables, or verification script, please cite it as below."
-title: "Space Dealer Study AS-048: The Gaia DR4 nss_resolved_pair Blended-VIM Phantom-IMBH Trap (Up to 525,542 M_sun), Three Uncatalogued High-Latitude Field Dippers Verified Across 11 Years of Gaia DR4 and ZTF DR23, Unambiguously Counter-Orbiting 3D Triples, and Cross-Modal Anomaly Vetting"
+title: "Blending Behind Implausible Companion Masses in Gaia DR4 Resolved Pairs, a Gaia-Only Dimming Event, and Candidate Counter-Orbiting Triples (AS-048)"
 authors:
   - family-names: "Russell"
     given-names: "Sean"
