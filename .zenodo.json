@@ -2,7 +2,7 @@
   "title": "Blending Behind Implausible Companion Masses in Gaia DR4 Resolved Pairs, a Gaia-Only Dimming Event, and Candidate Counter-Orbiting Triples (AS-048)",
   "upload_type": "publication",
   "publication_type": "report",
-  "description": "Four-track all-sky Gaia DR4 forensic catalog audit and multi-survey discovery study (Space Dealer Study AS-048): (1) exposes the Gaia DR4 gaiadr4.nss_resolved_pair Blended-VIM Phantom-IMBH Trap, where 1,567 clean (flags = 0, tuwe_primary < 2.5) resolved pairs claim invisible companions >= 10 M_sun (621 >= 100 M_sun, 103 >= 1,000 M_sun, peaking at 525,541.8 M_sun in DiverseJerk and 19,057.6 M_sun in DiverseAcceleration) while controlled population testing proves 86.0% (424/493) carry ipd_frac_multi_peak > 0 vs 20.6% (103/500) in matched low-mass controls (OR = 23.68, p = 1.54e-102) with a 20.5x higher median 66-month photometric variability amplitude (0.430 vs 0.021 mag); (2) discovers and verifies across 11 years of Gaia DR4 (2014-2020) and per-filter ZTF DR23 (2018-2025) three high-latitude field dippers absent from SIMBAD, AAVSO VSX, ASAS-SN, ZTF Chen+2020, Gaia DR3/DR4 variable classifiers, and Zenodo: isolated nearby M dwarf Gaia DR4 3635262660092409856 (one-off 500-day +0.72 mag occultation in 2014-2016 followed by 9 years of flat quiescence), bright RV = -118 km/s subgiant Gaia DR4 4219365563669874304 (14-day achromatic +0.38 mag occultation plus recurring multi-week gray dips in ZTF), and missed detached eclipsing binary Gaia DR4 46335829473881600; (3) performs a Binnendijk node-degeneracy audit across all 809 sig >= 5 gaiadr4.nss_multiple_orbits OrbitalAlternativeMultiple triples, isolating 8 strictly unambiguous opposite-handedness retrograde 3D triples (min(i_mut_A, i_mut_B) >= 95 deg, led by 41.05-sigma DR4 2040301369041928192 and DR4 5115189780477670656 at i_mut = 136.4-142.6 deg) plus the 27.92-sigma 5.011:1 resonant triple DR4 1989256644804368640; and (4) documents five-modality blind anomaly vetting across 7,910 full-sky stars alongside clean null controls on edge-on self-lensing, kicked broken triples, and isolated N >= 5 field hierarchies.",
+  "description": "Gaia DR4 resolved-pair solutions assign unseen companions of 10 to over 500,000 solar masses to 1,567 clean pairs, and these pairs are strongly associated with blended images (86 percent flagged for multiple image peaks against 21 percent of controls). Of three dimming stars first reported as uncatalogued dippers, two are eclipsing binaries, and the third, the M dwarf 3635262660092409856, shows a single 500-day dimming event seen only by Gaia. Among 809 significant Gaia 3D triple orbits, eight candidates have opposite-handed inner and outer orbits under both node choices, though the orbits are not yet shown to be physical. Version 1.1.0 (2026-12-09) carries the revised title and summary. It supersedes version 1.0.0. Full paper: https://slopdealer.com/research/papers/as-048/",
   "creators": [
     {
       "name": "Russell, Sean",
@@ -22,5 +22,6 @@
     "cross-modal anomaly detection"
   ],
   "license": "MIT",
-  "access_right": "open"
+  "access_right": "open",
+  "publication_date": "2026-12-09"
 }
