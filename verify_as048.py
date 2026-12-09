@@ -21,13 +21,27 @@ ESA_TAP = "https://gea.esac.esa.int/tap-server/tap/sync"
 SIMBAD_TAP = "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync"
 
 
-def tap(url: str, adql: str, timeout: int = 60):
+def _tap_once(url: str, adql: str, timeout: int = 60):
     data = urllib.parse.urlencode({"REQUEST": "doQuery", "LANG": "ADQL", "FORMAT": "json", "QUERY": adql}).encode()
     req = urllib.request.Request(url, data=data, headers={"User-Agent": "VerifyAS048/1.0"})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         p = json.loads(r.read().decode("utf-8"))
     cols = [c["name"] for c in p.get("metadata", [])]
     return [dict(zip(cols, row)) for row in p.get("data", [])]
+
+SIMBAD_MIRRORS = [SIMBAD_TAP, "https://simbad.idia.ac.za/simbad/sim-tap/sync"]
+
+
+def tap(url: str, adql: str, timeout: int = 60):
+    """Query a TAP service. SIMBAD queries fall back to a mirror when the first host does not answer."""
+    urls = SIMBAD_MIRRORS if url == SIMBAD_TAP else [url]
+    last = None
+    for i, u in enumerate(urls):
+        try:
+            return _tap_once(u, adql, min(timeout, 20) if (len(urls) > 1 and i == 0) else timeout)
+        except Exception as exc:  # network failure: try the next mirror
+            last = exc
+    raise last
 
 
 def thiele_innes_to_campbell(a, b, f, g):
