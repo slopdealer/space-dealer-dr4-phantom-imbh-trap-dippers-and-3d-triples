@@ -10,6 +10,8 @@
 
 ---
 
+> **Catalogue audit notice (11 December 2026).** 1 object gets a correction or a credit to earlier catalogue entries, with its status unchanged. See the [notice in this file](#catalogue-audit-notice-11-december-2026) and `tables/catalogue_audit_20261211.csv`. The archived versions before this one predate the notice.
+
 ## Executive Summary
 
 This archive packages four independently audited all-sky Gaia DR4 forensic and multi-survey discovery tracks, enforcing zero overlap against Space Dealer Studies AS-001 through AS-047 and live `gaiadr4.bh_two_body_orbit`, together with controlled statistical baselines, 11-year multi-survey verification, and explicit instrumental rejections:
@@ -57,6 +59,16 @@ This archive packages four independently audited all-sky Gaia DR4 forensic and m
 ![Track 2: 11-Year Verification of Gaia DR4 4219365563669874304](figures/fig2_dipper_4219365563669874304_11yr.png)
 ![Track 2: 11-Year Verification of Gaia DR4 3635262660092409856](figures/fig3_dipper_3635262660092409856_11yr.png)
 ![Track 3: Node-Degeneracy Audit of 809 3D Triples](figures/fig4_3d_triples_node_degeneracy_audit.png)
+
+## Catalogue audit notice (11 December 2026)
+
+Every published object was checked again against SIMBAD, the Gaia DR3 variability, classification and orbit tables, AAVSO VSX, ASAS-SN, the ZTF and ATLAS variable catalogues, the Multiple Star Catalog, the Washington Double Star Catalog, SB9, Milliquas, the Kepler and TESS eclipsing-binary catalogues, a position sweep of recent VizieR catalogues and Zenodo. 1 object gets a correction or a credit to earlier catalogue entries, with its status unchanged.
+
+Machine-readable copy: `tables/catalogue_audit_20261211.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | Status | What the catalogues show |
+| --- | --- | --- | --- |
+| `1989256644804368640` | Gaia DR4 1989256644804368640 | Not in the site catalogue | Gaia DR3 already lists an orbit with a 266.4 day period for this star (Gaia Collaboration, Arenou et al. 2023), which matches the 265.8 day orbit here. The 53 day inner orbit and the triple are reported here. |
 
 ## Acknowledgements
 

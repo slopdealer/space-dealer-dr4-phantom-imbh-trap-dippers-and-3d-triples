@@ -1,0 +1,2 @@
+gaia_dr4_source_id,name_in_study,status_before,status_now,note
+1989256644804368640,Gaia DR4 1989256644804368640,Not in the site catalogue,Not in the site catalogue,"Gaia DR3 already lists an orbit with a 266.4 day period for this star (Gaia Collaboration, Arenou et al. 2023), which matches the 265.8 day orbit here. The 53 day inner orbit and the triple are reported here."
