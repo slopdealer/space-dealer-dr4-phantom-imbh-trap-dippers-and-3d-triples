@@ -4,7 +4,7 @@
 
 **The Gaia DR4 `nss_resolved_pair` Blended-VIM Phantom-IMBH Trap (Up to 525,542 M_sun), Three High-Latitude Field Dippers Verified Across 11 Years of Gaia DR4 and ZTF DR23, Unambiguously Counter-Orbiting 3D Triples, and Cross-Modal Anomaly Vetting**
 
-- **Author:** Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)
+- **Author:** Space Dealer (Slop Dealer Research Institute, Perth, WA, Australia)
 - **Full Paper:** https://slopdealer.com/research/papers/as-048/
 - **Verification:** Run `python verify_as048.py` to independently reproduce all core claims live against ESA Gaia DR4 TAP, SIMBAD CfA TAP, and VizieR CfA.
 
